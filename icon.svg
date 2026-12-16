@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Trash can">
+  <g fill="none" stroke="#4b63c9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 11.5h18"/>
+    <path d="M14 11.5V8.7A1.7 1.7 0 0 1 15.7 7h4.6A1.7 1.7 0 0 1 22 8.7v2.8"/>
+    <path d="M11.8 11.5 12.9 27a1.6 1.6 0 0 0 1.6 1.5h7a1.6 1.6 0 0 0 1.6-1.5l1.1-15.5"/>
+    <path d="M15.6 15.7v7.6M20.4 15.7v7.6"/>
+  </g>
+</svg>

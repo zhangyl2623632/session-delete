@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete sessions",
+    "description": "Adds Delete session to a Session's context menu and Ctrl+D (⌘D on macOS) for the current Session in Desktop, plus a History management page for batch deletion, progress, retry and ZIP backup export. Deletion permanently removes the session log with no recycle copy. A live Session is archived first and its log is deleted on the next DSH start; deletions write an audit log. Sessions with scheduled tasks are refused. On Desktop Windows/macOS the built-in Archive shortcut is aligned to Ctrl+Shift+H unless already customized."
+  }
+}
